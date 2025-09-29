@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Q3 Report",
+    "url": "https://file-examples.com/wp-content/uploads/2017/02/file-sample_100kB.docx",
+    "kind": "docx"
+  },
+  {
+    "fileName": "Legacy Resume.doc",
+    "fileUrl": "https://calibre-ebook.com/downloads/demos/demo.docx"
+  },
+  {
+    "url": "/samples/offer-letter.docx"
+  },
+  {
+    "name": "HR Policy",
+    "kind": "doc",
+    "url": "/samples/hr-policy.doc",
+    "thumbUrl": "/samples/hr-policy-thumb.png"
+  },
+  {
+    "fileName": "Meeting Notes.docx",
+    "fileUrl": "/samples/meeting-notes.docx",
+    "thumbUrl": "/samples/meeting-notes-thumb.png"
+  }
+]
